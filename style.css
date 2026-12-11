@@ -25,6 +25,26 @@ a:hover{
 	color: gray;
 }
 
+
+.navbar {
+  display: flex;
+  justify-content: center; /* Centers items horizontally */
+  align-items: center;     /* Centers items vertically */
+  gap: 24px;               /* Space between links */
+  background-color: #cccccc;
+  padding: 14px 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 20px;
+}
+
+.navbar a:hover {
+  color: #ffffff;
+}
+
 @media (max-width: 750px) {
 	
 	img {
