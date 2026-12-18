@@ -129,4 +129,12 @@ footer {
   	color: #ffffff;
 	}
 
+	.about .content p {
+		font-size: 1.5rem;
+		padding: 5px;
+		text-align: justify;
+	  line-height: 1.5;
+	}
+
+
 }
