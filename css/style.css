@@ -136,5 +136,9 @@ footer {
 	  line-height: 1.5;
 	}
 
+	footer {
+		text-align: center;
+		font-size: 1rem;
+	}
 
 }
