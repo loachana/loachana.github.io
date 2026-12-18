@@ -45,6 +45,35 @@ a:hover{
   color: #ffffff;
 }
 
+
+
+@media (max-width: 600px) {
+    .about {
+        margin: 25px 15px;
+        padding: 25px;
+    }
+
+    .profile h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        padding: 18px;
+    }
+}
+
+.about .content p {
+	font-size: 1.5rem;
+	padding: 100px;
+	text-align: justify;
+  line-height: 1.5;
+}
+
+footer {
+	text-align: center;
+}
+
+
 @media (max-width: 750px) {
 	
 	img {
