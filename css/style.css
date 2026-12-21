@@ -69,6 +69,13 @@ a:hover{
   line-height: 1.5;
 }
 
+.academic p {
+	font-size: 1.5rem;
+	padding: 100px;
+	text-align: justify;
+  line-height: 1.5;
+}
+
 footer {
 	text-align: center;
 }
@@ -130,6 +137,13 @@ footer {
 	}
 
 	.about .content p {
+		font-size: 1.5rem;
+		padding: 5px;
+		text-align: justify;
+	  line-height: 1.5;
+	}
+
+	.academic p {
 		font-size: 1.5rem;
 		padding: 5px;
 		text-align: justify;
