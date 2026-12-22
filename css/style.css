@@ -46,6 +46,14 @@ a:hover{
 }
 
 
+.profile-details p{
+	text-align: center;
+}
+
+.profile-details li{
+	text-align: center;
+}
+
 
 @media (max-width: 600px) {
     .about {
