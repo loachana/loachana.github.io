@@ -85,6 +85,29 @@ a:hover{
 }
 
 
+.EduQual {
+	text-align: left;
+	padding-left: 20px;
+}
+
+.TechDetails {
+	text-align: left;
+	padding-left: 20px;
+}
+
+.EduQualBullets {
+	font-size: 20px;
+}
+
+.AcaAch {
+	text-align: left;
+	padding-left: 20px;
+}
+
+.AcaAchBullets {
+	font-size: 20px;
+}
+
 footer {
 	text-align: center;
 }
